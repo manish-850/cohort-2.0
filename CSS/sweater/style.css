@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    padding: 30px 50px;
+    height: 100vh;
+    overflow: hidden;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+nav {
+    position: relative;
+    height: 50px;
+}
+
+.nav-left {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.nav-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    h1 {
+        font-weight: 400;
+        font-family: 'Times New Roman', Times, serif;
+    }
+}
+
+.nav-right {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+.hero {
+    position: relative;
+    height: calc(100vh - 50px);
+}
+
+.heading {
+    position: absolute;
+    top: -10%;
+    font-size: 20vw;
+    font-weight: 300;
+    pointer-events: none;
+}
+
+.hero img {
+    position: absolute;
+    object-fit: cover;
+}
+
+.hero #img1 {
+    top: 45%;
+    right: 38%;
+    height: 180px;
+    width: 150px;
+    
+}
+
+.hero #img2 {
+    top: 58%;
+    right: 29%;
+    height: 160px;
+    width: 140px;
+}
+
+.hero #img3 {
+    top: 32%;
+    right: 16%;
+    height: 250px;
+    width: 180px;
+}
+
+.bottom-left {
+    position: absolute;
+    bottom: 50px;
+    width: 20%;
+
+    h4 {
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .top {
+        p {
+            font-size: 12px;
+            margin-bottom: 30px;
+        }
+    }
+
+    .center {
+        p {
+            font-size: 12px;
+            margin-bottom: 50px;
+        }
+    }
+
+    .bottom {
+        i {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 25px;
+        }
+    }
+}
+
+.bottom-right {
+    position: absolute;
+    bottom: 50px;
+    right: 0px;
+    padding-bottom: 3px;
+
+    a {
+        border-bottom: 1px solid black;
+    }
+}
